@@ -1,0 +1,11 @@
+# Watch state (per-operator, contains alert history)
+ots-watch-state.json
+*.json.tmp
+
+# Operator config (may contain a private endpoint URL)
+ots-watch.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
